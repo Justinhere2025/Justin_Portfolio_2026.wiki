@@ -15,8 +15,8 @@ For this project I will only be making it for my year 11 projects, and will begi
 
 - Navigation Bar
     - Link to Homepage
-    - Spec2
-    - Spec3
+    - Project 1
+    - Project 2
 - Req2
     - Spec1
     - Spec2
