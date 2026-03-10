@@ -18,9 +18,9 @@ The end users of my website are Experinced game developers and game studios, who
     - Link to Homepage
     - Projects page
  
--Design
+- Design
    
-   -Background image
+  - Background image
   - Title/ Header
   - Colour
   - Text styling
