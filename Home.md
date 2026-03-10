@@ -17,21 +17,29 @@ The end users of my website are Experinced game developers and game studios, who
    
     - Link to Homepage
     - Projects page
+ 
+-Design
+   
+   -Background image
+  - Title/ Header
+  - Colour
+  - Text styling
+  
 
 ## Implications
 
 ### Aesthetics
->Aesthetics is about...
+>Aesthetics is about the style or apperance of something and how it makes people feel
 
->I will address this by...
+>I will address this by Styling my website in a green theme to make people feel calm relaxed and refreshed
 
 ### Functionality
->Functionality is about...
+>Functionality is about the purpose of something and how it works effectively
 
->I will address this by...
+>I will address this by making sure that buttons or pages work and display as intended 
 
 ### Usability
->Usability is about...
+>Usability is abouthow easily people can understand and use something without getting confused
 
->I will address this by...
+>I will address this by making sure that the text in my website is readable and the layout is simple. With buttons that are easy to find. 
 
